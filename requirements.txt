@@ -88,7 +88,7 @@ pywin32-ctypes==0.2.3 ; sys_platform == 'win32'
 requests==2.34.2
     # via inky-dash
 ruff==0.14.11
-setuptools==80.9.0
+setuptools==84.1.0
     # via
     #   pyinstaller
     #   pyinstaller-hooks-contrib
